@@ -2,10 +2,18 @@
   "zenkoku": {
     "region": "全国",
     "total_on_site": 204,
-    "fetched": 198,
-    "newest_pub_date": "2026-12-24",
-    "scraped_at": "2026-12-28T09:28:10.705354+09:00",
+    "fetched": 199,
+    "newest_pub_date": "2026-12-28",
+    "scraped_at": "2026-12-29T12:22:55.168432+09:00",
     "items": [
+      {
+        "id": "199354",
+        "title": "補助金・助成金：「産業雇用安定助成金（災害特例人材確保支援コース）」の対象期間が延長されました",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/199354",
+        "pub_date": "2026-12-28",
+        "org": "厚生労働省",
+        "period": ""
+      },
       {
         "id": "199101",
         "title": "補助金・助成金：「デジタル化・AI導入補助金2026「12月18日更新 スマートレジ類型/POSレジ類型の交付規程・公募要領公開のお知らせ」」",
@@ -151,6 +159,14 @@
         "period": ""
       },
       {
+        "id": "188419",
+        "title": "補助金・助成金：「令和8年度予算スキャンツール補助事業を開始します！～自動車の電子装置の故障探求をサポートする整備機器の導入等を支援します～」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/188419",
+        "pub_date": "2026-07-31",
+        "org": "国土交通省",
+        "period": "2026年8月7日～2027年1月29日"
+      },
+      {
         "id": "188505",
         "title": "補助金・助成金 ：「Scope3排出量削減のための企業間連携による省CO2設備投資促進事業」",
         "url": "https://j-net21.smrj.go.jp/snavi2/articles/188505",
@@ -173,14 +189,6 @@
         "pub_date": "2026-07-31",
         "org": "環境省",
         "period": ""
-      },
-      {
-        "id": "188419",
-        "title": "補助金・助成金：「令和8年度予算スキャンツール補助事業を開始します！～自動車の電子装置の故障探求をサポートする整備機器の導入等を支援します～」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/188419",
-        "pub_date": "2026-07-31",
-        "org": "国土交通省",
-        "period": "2026年8月7日～2027年1月29日"
       },
       {
         "id": "188500",
@@ -207,19 +215,19 @@
         "period": ""
       },
       {
-        "id": "187984",
-        "title": "支援情報：「経営承継準備関連保証」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/187984",
+        "id": "187986",
+        "title": "支援情報：「特定経営承継準備関連保証」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/187986",
         "pub_date": "2026-07-23",
         "org": "信用保証協会",
         "period": ""
       },
       {
-        "id": "187977",
-        "title": "融資・貸付：「環境・エネルギー対策資金（公害防止対策関係）」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/187977",
+        "id": "187984",
+        "title": "支援情報：「経営承継準備関連保証」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/187984",
         "pub_date": "2026-07-23",
-        "org": "株式会社日本政策金融公庫・沖縄振興開発金融公庫",
+        "org": "信用保証協会",
         "period": ""
       },
       {
@@ -231,19 +239,11 @@
         "period": ""
       },
       {
-        "id": "187986",
-        "title": "支援情報：「特定経営承継準備関連保証」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/187986",
+        "id": "187977",
+        "title": "融資・貸付：「環境・エネルギー対策資金（公害防止対策関係）」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/187977",
         "pub_date": "2026-07-23",
-        "org": "信用保証協会",
-        "period": ""
-      },
-      {
-        "id": "187989",
-        "title": "支援情報 ：「流動資産担保融資保証制度（ABL 保証制度）」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/187989",
-        "pub_date": "2026-07-23",
-        "org": "信用保証協会",
+        "org": "株式会社日本政策金融公庫・沖縄振興開発金融公庫",
         "period": ""
       },
       {
@@ -263,9 +263,9 @@
         "period": ""
       },
       {
-        "id": "187982",
-        "title": "支援情報：「経営承継関連保証」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/187982",
+        "id": "187981",
+        "title": "支援情報：「事業承継特別保証」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/187981",
         "pub_date": "2026-07-23",
         "org": "信用保証協会",
         "period": ""
@@ -290,6 +290,14 @@
         "id": "187988",
         "title": "支援情報 ：「特定社債保証制度（私募債保証制度）」",
         "url": "https://j-net21.smrj.go.jp/snavi2/articles/187988",
+        "pub_date": "2026-07-23",
+        "org": "信用保証協会",
+        "period": ""
+      },
+      {
+        "id": "187989",
+        "title": "支援情報 ：「流動資産担保融資保証制度（ABL 保証制度）」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/187989",
         "pub_date": "2026-07-23",
         "org": "信用保証協会",
         "period": ""
@@ -367,14 +375,6 @@
         "period": ""
       },
       {
-        "id": "188004",
-        "title": "支援情報：「地域商店街活性化法に基づく支援」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/188004",
-        "pub_date": "2026-07-23",
-        "org": "中小企業庁",
-        "period": ""
-      },
-      {
         "id": "188020",
         "title": "支援情報 ：「民間中心市街地商業活性化事業」",
         "url": "https://j-net21.smrj.go.jp/snavi2/articles/188020",
@@ -388,6 +388,14 @@
         "url": "https://j-net21.smrj.go.jp/snavi2/articles/188003",
         "pub_date": "2026-07-23",
         "org": "株式会社日本政策金融公庫・沖縄振興開発金融公庫",
+        "period": ""
+      },
+      {
+        "id": "188004",
+        "title": "支援情報：「地域商店街活性化法に基づく支援」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/188004",
+        "pub_date": "2026-07-23",
+        "org": "中小企業庁",
         "period": ""
       },
       {
@@ -415,9 +423,17 @@
         "period": ""
       },
       {
-        "id": "187919",
-        "title": "支援情報：「プロパー借換保証」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/187919",
+        "id": "187924",
+        "title": "支援情報：「協調支援型特別保証」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/187924",
+        "pub_date": "2026-07-22",
+        "org": "信用保証協会",
+        "period": ""
+      },
+      {
+        "id": "187923",
+        "title": "支援情報：「信用保証付債権DDSについて」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/187923",
         "pub_date": "2026-07-22",
         "org": "信用保証協会",
         "period": ""
@@ -439,17 +455,17 @@
         "period": ""
       },
       {
-        "id": "187918",
-        "title": "支援情報：「コロナ借換保証」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/187918",
+        "id": "187919",
+        "title": "支援情報：「プロパー借換保証」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/187919",
         "pub_date": "2026-07-22",
         "org": "信用保証協会",
         "period": ""
       },
       {
-        "id": "187924",
-        "title": "支援情報：「協調支援型特別保証」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/187924",
+        "id": "187918",
+        "title": "支援情報：「コロナ借換保証」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/187918",
         "pub_date": "2026-07-22",
         "org": "信用保証協会",
         "period": ""
@@ -463,9 +479,9 @@
         "period": "2026年7月7日～2027年2月26日"
       },
       {
-        "id": "187012",
-        "title": "支援情報：「信用保証制度」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/187012",
+        "id": "187013",
+        "title": "支援情報：「セーフティネット保証制度」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/187013",
         "pub_date": "2026-07-09",
         "org": "信用保証協会",
         "period": ""
@@ -487,9 +503,9 @@
         "period": ""
       },
       {
-        "id": "187013",
-        "title": "支援情報：「セーフティネット保証制度」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/187013",
+        "id": "187012",
+        "title": "支援情報：「信用保証制度」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/187012",
         "pub_date": "2026-07-09",
         "org": "信用保証協会",
         "period": ""
@@ -615,11 +631,11 @@
         "period": ""
       },
       {
-        "id": "185930",
-        "title": "融資・貸付 ：「経営セーフティ共済（中小企業倒産防止共済制度）」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/185930",
+        "id": "185931",
+        "title": "支援情報：「中小企業退職金共済制度」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/185931",
         "pub_date": "2026-06-25",
-        "org": "独立行政法人中小企業基盤整備機構",
+        "org": "独立行政法人勤労者退職金共済機構",
         "period": ""
       },
       {
@@ -639,11 +655,19 @@
         "period": ""
       },
       {
-        "id": "185931",
-        "title": "支援情報：「中小企業退職金共済制度」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/185931",
+        "id": "185930",
+        "title": "融資・貸付 ：「経営セーフティ共済（中小企業倒産防止共済制度）」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/185930",
         "pub_date": "2026-06-25",
-        "org": "独立行政法人勤労者退職金共済機構",
+        "org": "独立行政法人中小企業基盤整備機構",
+        "period": ""
+      },
+      {
+        "id": "185806",
+        "title": "補助金・助成金 ：「グローバルサウス未来志向型共創等事業」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/185806",
+        "pub_date": "2026-06-24",
+        "org": "経済産業省",
         "period": ""
       },
       {
@@ -658,14 +682,6 @@
         "id": "185799",
         "title": "補助金・助成金 ：「貿易プラットフォーム活用による貿易手続デジタル化推進事業」",
         "url": "https://j-net21.smrj.go.jp/snavi2/articles/185799",
-        "pub_date": "2026-06-24",
-        "org": "経済産業省",
-        "period": ""
-      },
-      {
-        "id": "185806",
-        "title": "補助金・助成金 ：「グローバルサウス未来志向型共創等事業」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/185806",
         "pub_date": "2026-06-24",
         "org": "経済産業省",
         "period": ""
@@ -813,14 +829,6 @@
         "pub_date": "2026-06-02",
         "org": "厚生労働省",
         "period": ""
-      },
-      {
-        "id": "184140",
-        "title": "補助金・助成金：「令和8年度予算　環境対応型石油製品販売業支援事業（下記5事業）」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/184140",
-        "pub_date": "2026-06-02",
-        "org": "一般社団法人全国石油協会",
-        "period": "2026年5月25日～2026年12月28日"
       },
       {
         "id": "183921",
@@ -1594,11 +1602,27 @@
   },
   "tokyo": {
     "region": "東京都",
-    "total_on_site": 182,
-    "fetched": 177,
-    "newest_pub_date": "2026-12-24",
-    "scraped_at": "2026-12-28T09:28:32.434426+09:00",
+    "total_on_site": 181,
+    "fetched": 179,
+    "newest_pub_date": "2026-12-28",
+    "scraped_at": "2026-12-29T12:23:18.157472+09:00",
     "items": [
+      {
+        "id": "199350",
+        "title": "【武蔵野市】補助金・助成金 ：「武蔵野市居宅介護支援事業所事務支援補助金」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/199350",
+        "pub_date": "2026-12-28",
+        "org": "武蔵野市",
+        "period": "～2027年2月26日"
+      },
+      {
+        "id": "199242",
+        "title": "【調布市】補助金・助成金：「調布市介護職員研修受講費等補助金」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/199242",
+        "pub_date": "2026-12-28",
+        "org": "調布市",
+        "period": "～2027年2月26日"
+      },
       {
         "id": "198984",
         "title": "【調布市】補助金・助成金：「（事業者向け）調布市介護サービス事業所等物価高騰対策補助金」",
@@ -1752,12 +1776,12 @@
         "period": "2026年12月18日～2027年1月29日"
       },
       {
-        "id": "198587",
-        "title": "【台東区】補助金・助成金：「台東区介護・障害福祉サービス等人材採用活動経費助成事業」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/198587",
+        "id": "198616",
+        "title": "【目黒区】補助金・助成金：「中小企業の省力化投資を支援します」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/198616",
         "pub_date": "2026-12-17",
-        "org": "台東区",
-        "period": "～2027年2月26日"
+        "org": "目黒区",
+        "period": "～2027年1月29日"
       },
       {
         "id": "198569",
@@ -1792,20 +1816,20 @@
         "period": "2026年12月1日～2027年4月23日"
       },
       {
+        "id": "198587",
+        "title": "【台東区】補助金・助成金：「台東区介護・障害福祉サービス等人材採用活動経費助成事業」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/198587",
+        "pub_date": "2026-12-17",
+        "org": "台東区",
+        "period": "～2027年2月26日"
+      },
+      {
         "id": "198584",
         "title": "【杉並区】補助金・助成金：「リユース容器活用支援助成」",
         "url": "https://j-net21.smrj.go.jp/snavi2/articles/198584",
         "pub_date": "2026-12-17",
         "org": "杉並区",
         "period": "2026年4月10日～2027年1月29日"
-      },
-      {
-        "id": "198597",
-        "title": "【東京都】補助金・助成金：「緊急強化BCP実践促進助成金の募集を開始します　助成率、対象経費を拡充して実施」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/198597",
-        "pub_date": "2026-12-17",
-        "org": "東京都、公益財団法人東京都中小企業振興公社",
-        "period": "2026年12月25日～2027年1月27日"
       },
       {
         "id": "198598",
@@ -1816,12 +1840,12 @@
         "period": "2026年12月25日～2027年1月27日"
       },
       {
-        "id": "198616",
-        "title": "【目黒区】補助金・助成金：「中小企業の省力化投資を支援します」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/198616",
+        "id": "198597",
+        "title": "【東京都】補助金・助成金：「緊急強化BCP実践促進助成金の募集を開始します　助成率、対象経費を拡充して実施」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/198597",
         "pub_date": "2026-12-17",
-        "org": "目黒区",
-        "period": "～2027年1月29日"
+        "org": "東京都、公益財団法人東京都中小企業振興公社",
+        "period": "2026年12月25日～2027年1月27日"
       },
       {
         "id": "198234",
@@ -2048,22 +2072,6 @@
         "period": "2026年11月2日～2027年3月31日"
       },
       {
-        "id": "193191",
-        "title": "補助金・助成金：「広告宣伝活動費支援事業補助金」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/193191",
-        "pub_date": "2026-10-02",
-        "org": "港区",
-        "period": "2026年4月27日～2027年1月31日"
-      },
-      {
-        "id": "193162",
-        "title": "補助金・助成金 ：「中小企業融資あっせん制度 信用保証料の補助についてのご案内」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/193162",
-        "pub_date": "2026-10-02",
-        "org": "港区",
-        "period": ""
-      },
-      {
         "id": "193165",
         "title": "補助金・助成金：「中小企業デジタル技術導入促進補助金」",
         "url": "https://j-net21.smrj.go.jp/snavi2/articles/193165",
@@ -2072,12 +2080,20 @@
         "period": "2026年5月11日～2027年2月26日"
       },
       {
-        "id": "193197",
-        "title": "補助金・助成金：「クリーンな飲食店づくり応援補助金（店内衛生環境整備補助金）」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/193197",
+        "id": "193191",
+        "title": "補助金・助成金：「広告宣伝活動費支援事業補助金」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/193191",
         "pub_date": "2026-10-02",
         "org": "港区",
-        "period": "2026年4月13日～2027年1月18日"
+        "period": "2026年4月27日～2027年1月31日"
+      },
+      {
+        "id": "193115",
+        "title": "【新宿区】支援情報：「新宿区中小企業支援ガイド」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/193115",
+        "pub_date": "2026-10-02",
+        "org": "新宿区",
+        "period": ""
       },
       {
         "id": "193122",
@@ -2112,6 +2128,14 @@
         "period": ""
       },
       {
+        "id": "193162",
+        "title": "補助金・助成金 ：「中小企業融資あっせん制度 信用保証料の補助についてのご案内」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/193162",
+        "pub_date": "2026-10-02",
+        "org": "港区",
+        "period": ""
+      },
+      {
         "id": "193193",
         "title": "補助金・助成金：「中小企業人材確保支援事業補助金」",
         "url": "https://j-net21.smrj.go.jp/snavi2/articles/193193",
@@ -2136,76 +2160,12 @@
         "period": "2026年4月13日～2027年2月26日"
       },
       {
-        "id": "193208",
-        "title": "補助金・助成金：「専門家派遣事業補助金」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/193208",
+        "id": "193197",
+        "title": "補助金・助成金：「クリーンな飲食店づくり応援補助金（店内衛生環境整備補助金）」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/193197",
         "pub_date": "2026-10-02",
         "org": "港区",
-        "period": "2026年4月13日～"
-      },
-      {
-        "id": "193230",
-        "title": "補助金・助成金：「特定補助金専門家活用支援」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/193230",
-        "pub_date": "2026-10-02",
-        "org": "公益財団法人台東区産業振興事業団",
-        "period": "～2027年1月29日"
-      },
-      {
-        "id": "193229",
-        "title": "補助金・助成金：「小規模事業者 事業承継支援」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/193229",
-        "pub_date": "2026-10-02",
-        "org": "公益財団法人台東区産業振興事業団",
-        "period": "2026年4月1日～"
-      },
-      {
-        "id": "193228",
-        "title": "補助金・助成金：「人材確保支援」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/193228",
-        "pub_date": "2026-10-02",
-        "org": "公益財団法人台東区産業振興事業団",
-        "period": "2026年4月1日～2027年1月29日"
-      },
-      {
-        "id": "193227",
-        "title": "補助金・助成金：「経営基盤強化支援」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/193227",
-        "pub_date": "2026-10-02",
-        "org": "公益財団法人台東区産業振興事業団",
-        "period": "2026年4月1日～2027年1月29日"
-      },
-      {
-        "id": "193226",
-        "title": "【文京区】補助金・助成金：「文京区信用保証料補助金（令和9年3月31日終了予定）」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/193226",
-        "pub_date": "2026-10-02",
-        "org": "文京区",
-        "period": ""
-      },
-      {
-        "id": "193225",
-        "title": "【文京区】補助金・助成金：「展示会等出展費用補助金」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/193225",
-        "pub_date": "2026-10-02",
-        "org": "文京区",
-        "period": "2026年4月1日～"
-      },
-      {
-        "id": "193224",
-        "title": "【文京区】補助金・助成金：「各種認証取得費等補助金」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/193224",
-        "pub_date": "2026-10-02",
-        "org": "文京区",
-        "period": "2026年4月1日～"
-      },
-      {
-        "id": "193222",
-        "title": "【文京区】補助金・助成金：「文京区中小企業人材強化支援事業補助金（リスキリング）」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/193222",
-        "pub_date": "2026-10-02",
-        "org": "文京区",
-        "period": "2026年4月1日～2027年3月31日"
+        "period": "2026年4月13日～2027年1月18日"
       },
       {
         "id": "193206",
@@ -2216,12 +2176,28 @@
         "period": "2026年4月13日～2027年1月31日"
       },
       {
+        "id": "193208",
+        "title": "補助金・助成金：「専門家派遣事業補助金」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/193208",
+        "pub_date": "2026-10-02",
+        "org": "港区",
+        "period": "2026年4月13日～"
+      },
+      {
         "id": "193212",
         "title": "補助金・助成金：「研究機関活用支援事業補助金」",
         "url": "https://j-net21.smrj.go.jp/snavi2/articles/193212",
         "pub_date": "2026-10-02",
         "org": "港区",
         "period": "2026年4月6日～2027年3月5日"
+      },
+      {
+        "id": "193213",
+        "title": "補助金・助成金：「産業見本市等出展支援事業補助金」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/193213",
+        "pub_date": "2026-10-02",
+        "org": "港区",
+        "period": "2026年4月1日～"
       },
       {
         "id": "193219",
@@ -2240,12 +2216,76 @@
         "period": ""
       },
       {
+        "id": "193222",
+        "title": "【文京区】補助金・助成金：「文京区中小企業人材強化支援事業補助金（リスキリング）」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/193222",
+        "pub_date": "2026-10-02",
+        "org": "文京区",
+        "period": "2026年4月1日～2027年3月31日"
+      },
+      {
         "id": "193223",
         "title": "【文京区】補助金・助成金：「持続可能性向上支援補助金（生産性向上設備）」",
         "url": "https://j-net21.smrj.go.jp/snavi2/articles/193223",
         "pub_date": "2026-10-02",
         "org": "文京区",
         "period": ""
+      },
+      {
+        "id": "193224",
+        "title": "【文京区】補助金・助成金：「各種認証取得費等補助金」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/193224",
+        "pub_date": "2026-10-02",
+        "org": "文京区",
+        "period": "2026年4月1日～"
+      },
+      {
+        "id": "193225",
+        "title": "【文京区】補助金・助成金：「展示会等出展費用補助金」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/193225",
+        "pub_date": "2026-10-02",
+        "org": "文京区",
+        "period": "2026年4月1日～"
+      },
+      {
+        "id": "193226",
+        "title": "【文京区】補助金・助成金：「文京区信用保証料補助金（令和9年3月31日終了予定）」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/193226",
+        "pub_date": "2026-10-02",
+        "org": "文京区",
+        "period": ""
+      },
+      {
+        "id": "193227",
+        "title": "補助金・助成金：「経営基盤強化支援」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/193227",
+        "pub_date": "2026-10-02",
+        "org": "公益財団法人台東区産業振興事業団",
+        "period": "2026年4月1日～2027年1月29日"
+      },
+      {
+        "id": "193228",
+        "title": "補助金・助成金：「人材確保支援」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/193228",
+        "pub_date": "2026-10-02",
+        "org": "公益財団法人台東区産業振興事業団",
+        "period": "2026年4月1日～2027年1月29日"
+      },
+      {
+        "id": "193229",
+        "title": "補助金・助成金：「小規模事業者 事業承継支援」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/193229",
+        "pub_date": "2026-10-02",
+        "org": "公益財団法人台東区産業振興事業団",
+        "period": "2026年4月1日～"
+      },
+      {
+        "id": "193230",
+        "title": "補助金・助成金：「特定補助金専門家活用支援」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/193230",
+        "pub_date": "2026-10-02",
+        "org": "公益財団法人台東区産業振興事業団",
+        "period": "～2027年1月29日"
       },
       {
         "id": "192775",
@@ -2278,6 +2318,14 @@
         "pub_date": "2026-09-29",
         "org": "公益財団法人 東京都中小企業振興公社",
         "period": "2026年9月28日～2027年1月29日"
+      },
+      {
+        "id": "192745",
+        "title": "【新宿区】補助金・助成金：「中東情勢の影響に関するご案内（保証料補助拡充）」",
+        "url": "https://j-net21.smrj.go.jp/snavi2/articles/192745",
+        "pub_date": "2026-09-28",
+        "org": "新宿区",
+        "period": "2026年10月1日～2028年3月31日"
       },
       {
         "id": "192749",
@@ -2326,14 +2374,6 @@
         "pub_date": "2026-08-25",
         "org": "墨田区",
         "period": ""
-      },
-      {
-        "id": "189880",
-        "title": "【小平市】融資・貸付：【経営状況が悪化している事業者の方へ】緊急経済対策資金の融資あっせん",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/189880",
-        "pub_date": "2026-08-18",
-        "org": "小平市",
-        "period": "2026年9月1日～2026年12月28日"
       },
       {
         "id": "189737",
@@ -2494,14 +2534,6 @@
         "pub_date": "2026-06-30",
         "org": "千代田区",
         "period": ""
-      },
-      {
-        "id": "186235",
-        "title": "【千代田区】補助金・助成金：「事業所における備蓄物資購入の費用助成」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/186235",
-        "pub_date": "2026-06-30",
-        "org": "千代田区",
-        "period": "2026年4月1日～2026年12月28日"
       },
       {
         "id": "186236",
@@ -2776,14 +2808,6 @@
         "period": "2026年4月1日～2027年1月29日"
       },
       {
-        "id": "180461",
-        "title": "【墨田区】補助金・助成金：【令和8年度分の申請受付中】LED照明器具導入支援",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/180461",
-        "pub_date": "2026-04-15",
-        "org": "墨田区",
-        "period": "2026年4月1日～2026年12月28日"
-      },
-      {
         "id": "180462",
         "title": "【墨田区】補助金・助成金：「中小企業の就業規則整備を支援します！（墨田区就業規則整備補助金）」",
         "url": "https://j-net21.smrj.go.jp/snavi2/articles/180462",
@@ -3013,16 +3037,16 @@
         "url": "https://j-net21.smrj.go.jp/snavi2/articles/177147",
         "pub_date": "2026-03-03",
         "org": "八王子市",
-        "period": ""
+        "period": "先頭へ"
       }
     ]
   },
   "osaka": {
     "region": "大阪府",
-    "total_on_site": 44,
-    "fetched": 44,
+    "total_on_site": 43,
+    "fetched": 43,
     "newest_pub_date": "2026-12-25",
-    "scraped_at": "2026-12-28T09:28:39.981056+09:00",
+    "scraped_at": "2026-12-29T12:23:26.325973+09:00",
     "items": [
       {
         "id": "199175",
@@ -3263,14 +3287,6 @@
         "pub_date": "2026-05-26",
         "org": "東大阪市",
         "period": ""
-      },
-      {
-        "id": "182122",
-        "title": "【富田林市】補助金・助成金：「富田林市施設園芸猛暑対策補助金について」",
-        "url": "https://j-net21.smrj.go.jp/snavi2/articles/182122",
-        "pub_date": "2026-05-11",
-        "org": "富田林市",
-        "period": "2026年5月7日～2026年12月28日"
       },
       {
         "id": "181731",
